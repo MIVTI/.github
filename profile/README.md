@@ -1,6 +1,6 @@
 # ¡Hola! Somos Mivti 👋
 
-En **Mivti**, impulsamos la transformación digital de PyMEs y profesionales independientes. No solo desarrollamos software; creamos herramientas estratégicas que permiten a nuestros clientes escalar, automatizar y destacar en un entorno digital competitivo.
+En **Mivti**, impulsamos la transformación digital de PyMEs y profesionales independientes en la Región del Maule. No solo desarrollamos software; creamos herramientas estratégicas que permiten a nuestros clientes escalar, automatizar y destacar en un entorno digital competitivo.
 
 ## 🚀 Lo que hacemos
 Nos especializamos en convertir ideas en soluciones tecnológicas robustas:
