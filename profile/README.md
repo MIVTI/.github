@@ -20,7 +20,7 @@ Mantenemos un ecosistema de desarrollo moderno y eficiente para garantizar el re
 ## 🌐 Conecta con nosotros
 Estamos constantemente explorando nuevas tecnologías y formas de mejorar la productividad empresarial.
 
-* **Sitio Web:** [zaphkiel.cl](https://mivti.cl/)
+* **Sitio Web:** [mivti.cl](https://mivti.cl/)
 * **📍 Ubicación:** Talca, Chile.
 
 ---
